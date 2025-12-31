@@ -1,0 +1,74 @@
+{
+  "timestamp": {
+    "S": "1762977060"
+  },
+  "avg_hum": {
+    "N": "50.8"
+  },
+  "avg_lux": {
+    "N": "0"
+  },
+  "avg_sound": {
+    "N": "20"
+  },
+  "avg_temp": {
+    "N": "25.8"
+  },
+  "ax": {
+    "N": "0.745"
+  },
+  "ay": {
+    "N": "-4.461"
+  },
+  "az": {
+    "N": "8.364"
+  },
+  "bpm": {
+    "N": "45.7"
+  },
+  "light_condition": {
+    "S": "Dark"
+  },
+  "max": {
+    "N": "50"
+  },
+  "max_hum": {
+    "N": "51"
+  },
+  "max_lux": {
+    "N": "0"
+  },
+  "max_sound": {
+    "N": "62"
+  },
+  "max_temp": {
+    "N": "25.8"
+  },
+  "min": {
+    "N": "43"
+  },
+  "min_hum": {
+    "N": "50.8"
+  },
+  "min_lux": {
+    "N": "0"
+  },
+  "min_sound": {
+    "N": "10"
+  },
+  "min_temp": {
+    "N": "25.8"
+  },
+  "predicted_sleep_score": {
+    "N": "0.900000501276917"
+  },
+  "samples": {
+    "N": "23"
+  },
+  "sleep_stage": {
+    "S": "deep"
+  },
+  "sound_level": {
+    "S": "Quiet"
+  }
+}
